@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facundo Argüello | Portfolio</title>
+    <meta name="description" content="Professional portfolio of Facundo Argüello - Backend, Go, Python, Cloud and DevOps." />
+    <link rel="stylesheet" href="./src/ui/styles/main.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <div class="brand">FA</div>
+        <div class="links">
+          <a href="#sobre-mi" id="nav-about">About</a>
+          <a href="#historia" id="nav-timeline">Timeline</a>
+          <a href="#herramientas" id="nav-tools">Tools</a>
+          <a href="#experiencia" id="nav-experience">Experience</a>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="es">ES</button>
+        </div>
+      </nav>
+      <section class="hero-content container">
+        <p class="badge" id="hero-badge">Backend · Go · Python · Cloud</p>
+        <h1>Facundo Argüello</h1>
+        <p id="hero-description">Software Engineer focused on backend, robust architecture and fast value delivery.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="hero-contact" href="mailto:facundo.cesar.arguello@gmail.com">Contact me</a>
+          <a class="btn btn-secondary" id="hero-call" href="tel:+5493512215828">Call</a>
+        </div>
+      </section>
+    </header>
+
+    <main id="app" class="container"></main>
+
+    <footer class="footer container">
+      <p>© <span id="year"></span> Facundo Argüello · <span id="footer-text">Static portfolio for GitHub Pages</span></p>
+    </footer>
+
+    <script type="module" src="./src/ui/main.js"></script>
+  </body>
+</html>

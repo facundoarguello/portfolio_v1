@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Opsgenie">
+  <rect width="128" height="128" rx="18" fill="#111827"/>
+  <circle cx="64" cy="64" r="38" fill="#2563EB"/>
+  <path d="M64 36l8 16 18 3-13 13 3 18-16-9-16 9 3-18-13-13 18-3z" fill="#fff"/>
+</svg>
